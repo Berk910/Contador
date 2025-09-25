@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Puntos Berk</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <h1>Puntos Actuales</h1>
+
+  <div id="contador">0</div>
+   <div id="estado">Neutral</div>
+  <img id="imgEstado" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZnQzZHF2b3B5ZjZudHptbWtreWo2amMzYTR3a2k4a2N2OXkwbjVheiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/pwSO7cBLq9IsUPxk4I/giphy.gif" alt="imgEstado" width="120">
+
+
+  <div class="botones">
+    <button onclick="cambiar(-1)">-1</button>
+    <button onclick="cambiar(-5)">-5</button>
+    <button onclick="cambiar(-10)">-10</button>
+
+    <button onclick="cambiar(+1)">+1</button>
+    <button onclick="cambiar(+5)">+5</button>
+    <button onclick="cambiar(+10)">+10</button>
+  </div>
+  <div class="personalizado">
+    <input type="number" id="personalizado" placeholder="Valor" />
+  </div>
+
+  <div class="botones-personalizados">
+    <button onclick="personalizado('+')">Sumar</button>
+    <button onclick="personalizado('-')">Restar</button>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

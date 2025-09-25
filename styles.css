@@ -1,0 +1,92 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+#contador {
+  font-size: 4rem;
+  margin: 20px;
+  color: #333;
+}
+
+.botones {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+button {
+  font-size: 1rem;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  background: #3498db;
+  color: #fff;
+  border-radius: 5px;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+input {
+  width: 180px;
+  padding: 8px;
+  font-size: 1rem;
+  text-align: center;
+  margin-right: 10px;
+}
+
+.personalizado {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.botones-personalizados {
+  display: flex;     
+  gap: 10px;       
+  justify-content: center; 
+  margin-top: 10px; 
+}
+
+#estado {
+  font-size: 2rem;
+  color: #333;
+}
+
+#imgEstado {
+  width: 400px;
+  height: auto;
+  margin-top: 10px;
+}
+
+.fondo-mejor-amigo {
+  background: radial-gradient(circle at center, #a8e6c7 5%, #07ac2b 90%),
+  url("https://www.transparenttextures.com/patterns/redox-01.png");
+  background-blend-mode: overlay;
+}
+
+.fondo-amigo {
+  background: radial-gradient(circle at center, #f5f5f5 5%, #75a8f5 100%),
+  url("https://www.transparenttextures.com/patterns/rice-paper-3.png");
+  background-blend-mode: overlay;
+}
+
+.fondo-enojado {
+  background: radial-gradient(circle at center, #ff9a9e 5%, #ff6f61 100%),
+  url("https://www.transparenttextures.com/patterns/rice-paper-3.png");
+  background-blend-mode: overlay;
+}
